@@ -4,7 +4,7 @@ An AI study assistant built with **Retrieval-Augmented Generation (RAG)** and **
 Upload your own notes (PDF or TXT) and chat with them, take quizzes, and generate flashcards,
 mind maps, slides and short revision videos. Every answer is grounded in your documents and shows its sources.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:** _https://studymate-pro-adx2prkxdkatxewjmehiaf.streamlit.app/_
 
 ## Features
 
